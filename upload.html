@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Resource | EDUNEX</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .upload-container {
+            max-width: 850px;
+            margin: 50px auto;
+            padding: 25px;
+        }
+
+        .upload-heading {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .upload-heading h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .upload-heading p {
+            color: #aab5c5;
+        }
+
+        .upload-form {
+            background: #111d30;
+            border: 1px solid #263750;
+            border-radius: 12px;
+            padding: 30px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #354761;
+            border-radius: 7px;
+            background: #0b1525;
+            color: white;
+            font-size: 15px;
+            box-sizing: border-box;
+        }
+
+        .form-group textarea {
+            min-height: 110px;
+            resize: vertical;
+        }
+
+        .file-box {
+            border: 2px dashed #367fe8;
+            padding: 25px;
+            text-align: center;
+            border-radius: 9px;
+        }
+
+        .file-box input {
+            margin-top: 15px;
+            max-width: 100%;
+        }
+
+        .upload-button {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 7px;
+            background: #2678e8;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .upload-button:hover {
+            background: #145fc5;
+        }
+
+        .upload-notice {
+            margin-top: 20px;
+            padding: 15px;
+            background: #17263c;
+            border-radius: 7px;
+            color: #aab5c5;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 600px) {
+            .upload-container {
+                padding: 15px;
+            }
+
+            .upload-form {
+                padding: 20px;
+            }
+
+            .upload-heading h1 {
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="edunex-header">
+    <h2>EDUNEX</h2>
+
+    <nav class="main-navigation">
+        <a href="index.html">Home</a>
+        <a href="library.html">Library</a>
+        <a href="dashboard.html">Dashboard</a>
+    </nav>
+</header>
+
+<main class="upload-container">
+
+    <section class="upload-heading">
+        <h1>Contribute Knowledge</h1>
+        <p>Share educational resources and help others learn.</p>
+    </section>
+
+    <form class="upload-form" onsubmit="submitResource(event)">
+
+        <div class="form-group">
+            <label for="title">Resource Title</label>
+            <input
+                type="text"
+                id="title"
+                placeholder="Enter resource title"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="description">Resource Description</label>
+            <textarea
+                id="description"
+                placeholder="Describe what this resource covers..."
+                required
+            ></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="discipline">Discipline</label>
+            <select id="discipline" required>
+                <option value="">Select discipline</option>
+                <option>Engineering</option>
+                <option>Mathematics</option>
+                <option>Sciences</option>
+                <option>Technology</option>
+                <option>Arts and Humanities</option>
+                <option>Social Sciences</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="course">Course / Subject</label>
+            <input
+                type="text"
+                id="course"
+                placeholder="e.g. Engineering Mathematics"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="institution">Institution</label>
+            <input
+                type="text"
+                id="institution"
+                placeholder="Enter institution name"
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="level">Academic Level</label>
+            <select id="level" required>
+                <option value="">Select academic level</option>
+                <option>Beginner</option>
+                <option>Secondary School</option>
+                <option>100 Level</option>
+                <option>200 Level</option>
+                <option>300 Level</option>
+                <option>400 Level</option>
+                <option>500 Level</option>
+                <option>Postgraduate</option>
+                <option>General</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="type">Resource Type</label>
+            <select id="type" required>
+                <option value="">Select resource type</option>
+                <option>Lecture Notes</option>
+                <option>Textbook</option>
+                <option>Research Paper</option>
+                <option>Past Questions</option>
+                <option>Study Guide</option>
+                <option>Other</option>
+            </select>
+        </div>
+
+        <div class="form-group file-box">
+            <label for="resourceFile">Select Educational PDF</label>
+            <p>Choose a PDF file from your device.</p>
+
+            <input
+                type="file"
+                id="resourceFile"
+                accept=".pdf,application/pdf"
+                required
+            >
+        </div>
+
+        <button type="submit" class="upload-button">
+            Submit Resource
+        </button>
+
+        <div class="upload-notice">
+            <strong>Important:</strong> Only submit educational materials
+            you created or have permission to distribute. Resources will
+            require appropriate review before publication.
+
+            <br><br>
+
+            This is currently a demonstration form. Your PDF is not
+            uploaded or stored yet. Supabase integration will enable
+            actual file storage and submission.
+        </div>
+
+    </form>
+
+</main>
+
+<script>
+function submitResource(event) {
+    event.preventDefault();
+
+    const file = document.getElementById("resourceFile").files[0];
+
+    if (!file) {
+        alert("Please select a PDF file.");
+        return;
+    }
+
+    if (file.type !== "application/pdf") {
+        alert("Please select a valid PDF file.");
+        return;
+    }
+
+    alert(
+        "Your form is working! Actual resource submission will be activated when EDUNEX is connected to Supabase."
+    );
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join EDUNEX</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .auth-page {
+            min-height: 100vh;
+            padding: 35px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-sizing: border-box;
+        }
+
+        .auth-container {
+            width: 100%;
+            max-width: 430px;
+            background: #101d31;
+            border: 1px solid #294361;
+            border-radius: 18px;
+            padding: 30px 23px;
+            box-sizing: border-box;
+        }
+
+        .auth-logo {
+            color: #438cff;
+            font-size: 25px;
+            letter-spacing: 5px;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .auth-subtitle {
+            color: #aabbd3;
+            text-align: center;
+            font-size: 13px;
+            margin-bottom: 30px;
+        }
+
+        .auth-container h2 {
+            text-align: center;
+            font-size: 24px;
+            margin-bottom: 8px;
+        }
+
+        .auth-description {
+            text-align: center;
+            color: #9eafc7;
+            font-size: 13px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .auth-form label {
+            display: block;
+            color: #d5e2f4;
+            font-size: 13px;
+            margin: 17px 0 8px;
+        }
+
+        .auth-form input,
+        .auth-form select {
+            width: 100%;
+            padding: 14px;
+            box-sizing: border-box;
+            background: #081426;
+            border: 1px solid #304766;
+            border-radius: 8px;
+            color: white;
+            outline: none;
+            font-size: 14px;
+        }
+
+        .auth-form input:focus,
+        .auth-form select:focus {
+            border-color: #438cff;
+        }
+
+        .auth-form select option {
+            background: #101d31;
+        }
+
+        .auth-button {
+            width: 100%;
+            padding: 15px;
+            margin-top: 25px;
+            background: linear-gradient(135deg, #3989ff, #1760c9);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        .auth-switch {
+            text-align: center;
+            color: #aabbd3;
+            font-size: 13px;
+            margin-top: 23px;
+        }
+
+        .auth-switch a {
+            color: #65a6ff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .auth-back {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            color: #91a2ba;
+            text-decoration: none;
+            font-size: 13px;
+        }
+
+        .auth-note {
+            color: #91a2ba;
+            font-size: 11px;
+            line-height: 1.6;
+            text-align: center;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="auth-page">
+
+        <section class="auth-container">
+
+            <div class="auth-logo">EDUNEX</div>
+
+            <p class="auth-subtitle">
+                WHERE KNOWLEDGE CONNECTS.
+            </p>
+
+            <h2>Create your account</h2>
+
+            <p class="auth-description">
+                Join a growing ecosystem of learners,
+                educators and knowledge seekers.
+            </p>
+
+            <form class="auth-form" onsubmit="showMessage(event)">
+
+                <label for="fullName">Full Name</label>
+                <input
+                    type="text"
+                    id="fullName"
+                    placeholder="Enter your full name"
+                    required
+                >
+
+                <label for="email">Email Address</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="institution">Institution</label>
+                <input
+                    type="text"
+                    id="institution"
+                    placeholder="Your school or institution"
+                >
+
+                <label for="role">I am joining as</label>
+                <select id="role" required>
+                    <option value="">Select your role</option>
+                    <option value="Student">Student</option>
+                    <option value="Educator">Educator</option>
+                    <option value="Researcher">Researcher</option>
+                    <option value="Independent Learner">Independent Learner</option>
+                </select>
+
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Create a password"
+                    minlength="8"
+                    required
+                >
+
+                <button type="submit" class="auth-button">
+                    Create Account
+                </button>
+
+            </form>
+
+            <p class="auth-switch">
+                Already have an account?
+                <a href="login.html">Sign in</a>
+            </p>
+
+            <a href="index.html" class="auth-back">
+                ← Back to homepage
+            </a>
+
+            <p class="auth-note">
+                This is currently a visual prototype.
+                Account creation will be connected to a secure
+                backend when we implement authentication.
+            </p>
+
+        </section>
+
+    </main>
+
+    <script>
+        function showMessage(event) {
+            event.preventDefault();
+
+            alert(
+                "Your EDUNEX registration page is working! " +
+                "Real account creation will be activated " +
+                "when we connect the backend."
+            );
+        }
+    </script>
+
+</body>
+</html>

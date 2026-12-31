@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Resource Review | EDUNEX</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .review-container {
+            max-width: 1100px;
+            margin: 45px auto;
+            padding: 20px;
+        }
+
+        .review-heading {
+            margin-bottom: 30px;
+        }
+
+        .review-heading h1 {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .review-heading p {
+            color: #aab5c5;
+            line-height: 1.6;
+        }
+
+        .review-notice {
+            background: #17263c;
+            border-left: 4px solid #2678e8;
+            padding: 18px;
+            border-radius: 7px;
+            margin-bottom: 30px;
+            color: #c2ccda;
+            line-height: 1.6;
+        }
+
+        .review-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin-bottom: 30px;
+        }
+
+        .review-stat {
+            background: #111d30;
+            border: 1px solid #263750;
+            padding: 22px;
+            border-radius: 10px;
+        }
+
+        .review-stat p {
+            color: #aab5c5;
+            margin-bottom: 12px;
+        }
+
+        .review-stat h2 {
+            font-size: 28px;
+        }
+
+        .review-panel {
+            background: #111d30;
+            border: 1px solid #263750;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        .review-panel h2 {
+            margin-bottom: 20px;
+        }
+
+        .empty-review {
+            text-align: center;
+            padding: 40px 15px;
+        }
+
+        .empty-review h3 {
+            margin-bottom: 12px;
+        }
+
+        .empty-review p {
+            color: #aab5c5;
+            line-height: 1.6;
+        }
+
+        .criteria {
+            margin-top: 30px;
+            background: #111d30;
+            border: 1px solid #263750;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        .criteria h2 {
+            margin-bottom: 15px;
+        }
+
+        .criteria ul {
+            padding-left: 20px;
+            color: #c2ccda;
+            line-height: 2;
+        }
+
+        .prototype-warning {
+            margin-top: 25px;
+            color: #aab5c5;
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        @media (max-width: 650px) {
+            .review-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .review-heading h1 {
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="edunex-header">
+
+    <h2>EDUNEX</h2>
+
+    <nav class="main-navigation">
+        <a href="index.html">Home</a>
+        <a href="library.html">Library</a>
+        <a href="dashboard.html">Dashboard</a>
+    </nav>
+
+</header>
+
+<main class="review-container">
+
+    <section class="review-heading">
+        <h1>Resource Review Centre</h1>
+
+        <p>
+            Review educational contributions and maintain
+            the quality and reliability of the EDUNEX Library.
+        </p>
+    </section>
+
+    <div class="review-notice">
+        <strong>Quality matters.</strong>
+
+        Every resource submitted to EDUNEX should be checked
+        for relevance, accuracy, ownership and educational value
+        before it is published.
+    </div>
+
+    <section class="review-grid">
+
+        <div class="review-stat">
+            <p>Pending Reviews</p>
+            <h2>0</h2>
+        </div>
+
+        <div class="review-stat">
+            <p>Approved Resources</p>
+            <h2>0</h2>
+        </div>
+
+        <div class="review-stat">
+            <p>Rejected Resources</p>
+            <h2>0</h2>
+        </div>
+
+    </section>
+
+    <section class="review-panel">
+
+        <h2>Submission Queue</h2>
+
+        <div class="empty-review">
+
+            <h3>No Resources Awaiting Review</h3>
+
+            <p>
+                New submissions will appear here when the
+                resource submission and review systems are connected.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="criteria">
+
+        <h2>Resource Review Guidelines</h2>
+
+        <ul>
+            <li>Check that the resource is relevant to its selected discipline.</li>
+
+            <li>Confirm that the description accurately represents its contents.</li>
+
+            <li>Check that the material is readable and complete.</li>
+
+            <li>Verify that the contributor has permission to distribute it.</li>
+
+            <li>Check for misleading or unsupported academic claims.</li>
+
+            <li>Ensure that the resource is appropriately categorised.</li>
+        </ul>
+
+    </section>
+
+    <p class="prototype-warning">
+        This is a demonstration interface. It does not currently
+        approve, reject or publish resources. A secure moderator
+        account and server-side permission checks will be required
+        before this page can perform real review actions.
+    </p>
+
+</main>
+
+<footer>
+    <p>© 2026 EDUNEX. Where Knowledge Connects.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Contributions | EDUNEX</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .contributions-container {
+            max-width: 1100px;
+            margin: 45px auto;
+            padding: 20px;
+        }
+
+        .contributions-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        .contributions-heading h1 {
+            font-size: 30px;
+            margin-bottom: 8px;
+        }
+
+        .contributions-heading p {
+            color: #aab5c5;
+        }
+
+        .new-upload-button {
+            display: inline-block;
+            background: #2678e8;
+            color: white;
+            padding: 13px 18px;
+            border-radius: 7px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin-bottom: 35px;
+        }
+
+        .stat-card {
+            background: #111d30;
+            border: 1px solid #263750;
+            padding: 22px;
+            border-radius: 10px;
+        }
+
+        .stat-card h3 {
+            color: #aab5c5;
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+
+        .stat-card strong {
+            font-size: 28px;
+        }
+
+        .contribution-section {
+            background: #111d30;
+            border: 1px solid #263750;
+            border-radius: 10px;
+            padding: 25px;
+        }
+
+        .contribution-section h2 {
+            margin-bottom: 20px;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 45px 15px;
+        }
+
+        .empty-state h3 {
+            margin-bottom: 12px;
+        }
+
+        .empty-state p {
+            color: #aab5c5;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .empty-state a {
+            display: inline-block;
+            background: #2678e8;
+            color: white;
+            padding: 11px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+
+        .development-note {
+            background: #17263c;
+            padding: 17px;
+            border-radius: 8px;
+            margin-top: 25px;
+            color: #aab5c5;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        @media (max-width: 650px) {
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contributions-heading h1 {
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="edunex-header">
+    <h2>EDUNEX</h2>
+
+    <nav class="main-navigation">
+        <a href="index.html">Home</a>
+        <a href="library.html">Library</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="profile.html">My Profile</a>
+    </nav>
+</header>
+
+<main class="contributions-container">
+
+    <section class="contributions-heading">
+        <div>
+            <h1>My Contributions</h1>
+            <p>Manage the knowledge you share with EDUNEX.</p>
+        </div>
+
+        <a href="upload.html" class="new-upload-button">
+            + Upload Resource
+        </a>
+    </section>
+
+    <section class="stats-grid">
+
+        <div class="stat-card">
+            <h3>Total Contributions</h3>
+            <strong>0</strong>
+        </div>
+
+        <div class="stat-card">
+            <h3>Pending Review</h3>
+            <strong>0</strong>
+        </div>
+
+        <div class="stat-card">
+            <h3>Published Resources</h3>
+            <strong>0</strong>
+        </div>
+
+    </section>
+
+    <section class="contribution-section">
+
+        <h2>Your Resources</h2>
+
+        <div class="empty-state">
+
+            <h3>No Contributions Yet</h3>
+
+            <p>
+                You haven't submitted any educational resources yet.
+                Start contributing and help build a stronger
+                knowledge community.
+            </p>
+
+            <a href="upload.html">Submit Your First Resource</a>
+
+        </div>
+
+    </section>
+
+    <div class="development-note">
+        <strong>Development Notice</strong><br><br>
+        This page is currently a front-end prototype.
+        Contribution statistics, submission tracking and resource
+        management will become functional after Supabase integration.
+    </div>
+
+</main>
+
+<footer>
+    <p>© 2026 EDUNEX. Where Knowledge Connects.</p>
+</footer>
+
+</body>
+</html>

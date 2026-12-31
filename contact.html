@@ -1,0 +1,258 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | EDUNEX</title>
+    <link rel="stylesheet" href="style.css"><style>
+    .contact-container {
+        max-width: 1050px;
+        margin: 45px auto;
+        padding: 20px;
+    }
+
+    .contact-hero {
+        text-align: center;
+        padding: 45px 20px;
+        background: linear-gradient(135deg, #10213b, #174c88);
+        border-radius: 12px;
+        margin-bottom: 35px;
+    }
+
+    .contact-hero h1 {
+        font-size: 36px;
+        margin-bottom: 12px;
+    }
+
+    .contact-hero p {
+        color: #d5e2f3;
+        line-height: 1.7;
+    }
+
+    .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr 1.4fr;
+        gap: 25px;
+    }
+
+    .contact-info,
+    .contact-form {
+        background: #111d30;
+        border: 1px solid #263750;
+        border-radius: 12px;
+        padding: 28px;
+    }
+
+    .contact-info h2,
+    .contact-form h2 {
+        margin-bottom: 18px;
+    }
+
+    .contact-item {
+        padding: 16px 0;
+        border-bottom: 1px solid #263750;
+    }
+
+    .contact-item h3 {
+        color: #5b9df0;
+        font-size: 16px;
+        margin-bottom: 7px;
+    }
+
+    .contact-item p {
+        color: #aab5c5;
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .form-group {
+        margin-bottom: 18px;
+    }
+
+    .form-group label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: bold;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        width: 100%;
+        padding: 13px;
+        border: 1px solid #354761;
+        border-radius: 7px;
+        background: #0b1525;
+        color: white;
+        box-sizing: border-box;
+        font-size: 15px;
+    }
+
+    .form-group textarea {
+        min-height: 130px;
+        resize: vertical;
+    }
+
+    .send-button {
+        width: 100%;
+        padding: 14px;
+        border: none;
+        border-radius: 7px;
+        background: #2678e8;
+        color: white;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    .contact-note {
+        margin-top: 20px;
+        padding: 15px;
+        background: #17263c;
+        border-radius: 8px;
+        color: #aab5c5;
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    @media(max-width: 750px) {
+        .contact-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .contact-hero h1 {
+            font-size: 28px;
+        }
+    }
+</style>
+
+</head><body><header class="edunex-header">
+    <h2>EDUNEX</h2><nav class="main-navigation">
+    <a href="index.html">Home</a>
+    <a href="library.html">Library</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html">Sign In</a>
+</nav>
+
+</header><main class="contact-container"><section class="contact-hero">
+    <h1>Contact EDUNEX</h1>
+
+    <p>
+        Questions, ideas or feedback?
+        <br>
+        We're building a better connected learning experience.
+    </p>
+</section>
+
+<section class="contact-grid">
+
+    <div class="contact-info">
+
+        <h2>How Can We Help?</h2>
+
+        <div class="contact-item">
+            <h3>Technical Support</h3>
+            <p>
+                Report website problems, technical difficulties
+                or issues with your account.
+            </p>
+        </div>
+
+        <div class="contact-item">
+            <h3>General Enquiries</h3>
+            <p>
+                Ask questions about EDUNEX, its services
+                and available features.
+            </p>
+        </div>
+
+        <div class="contact-item">
+            <h3>Partnerships</h3>
+            <p>
+                Discuss educational collaborations,
+                institutional partnerships and opportunities.
+            </p>
+        </div>
+
+        <div class="contact-item">
+            <h3>Feedback</h3>
+            <p>
+                Share suggestions that could make
+                EDUNEX more useful and accessible.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="contact-form">
+
+        <h2>Send Us a Message</h2>
+
+        <form onsubmit="sendMessage(event)">
+
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name"
+                       placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email"
+                       placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="category">Enquiry Category</label>
+
+                <select id="category" required>
+                    <option value="">Select a category</option>
+                    <option>Technical Support</option>
+                    <option>General Enquiry</option>
+                    <option>Partnership</option>
+                    <option>Feedback</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject"
+                       placeholder="Enter message subject" required>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Your Message</label>
+                <textarea id="message"
+                          placeholder="How can we help you?"
+                          required></textarea>
+            </div>
+
+            <button type="submit" class="send-button">
+                Send Message
+            </button>
+
+        </form>
+
+        <div class="contact-note">
+            <strong>Note:</strong> The contact form is currently
+            a demonstration. Actual message delivery will be
+            activated when the EDUNEX backend is connected.
+        </div>
+
+    </div>
+
+</section>
+
+</main><footer>
+    <p>© 2026 EDUNEX. Where Knowledge Connects.</p>
+</footer><script>
+function sendMessage(event) {
+    event.preventDefault();
+
+    alert(
+        "Thank you for contacting EDUNEX. Message delivery will be activated in a future update."
+    );
+}
+</script></body>
+</html>

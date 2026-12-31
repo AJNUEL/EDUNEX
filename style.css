@@ -1,0 +1,1144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d18;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 5%;
+    background: #080d18;
+}
+
+.logo,
+.footer-logo {
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo span,
+.footer-logo span {
+    color: #347ff0;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #c5ccda;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #347ff0;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    font-size: 15px;
+}
+
+.login-btn {
+    background: #347ff0;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 8px;
+}
+
+/* HERO SECTION */
+
+.hero {
+    text-align: center;
+    padding: 120px 5% 90px;
+}
+
+.small-heading {
+    color: #7da7ed;
+    font-size: .resource-page {
+    padding: 25px;
+    color: white;
+}
+
+.back-link {
+    color: #4b91ff;
+    text-decoration: none;
+}
+
+.resource-page h2 {
+    margin-top: 30px;
+    color: #4b91ff;
+}
+
+.resource-info {
+    background: white;
+    color: #222;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 12px;
+}13px;
+    letter-spacing: 5px;
+    margin-bottom: 35px;
+}
+
+.hero h1 {
+    font-size: 46px;
+    line-height: 1.2;
+    margin-bottom: 35px;
+}
+
+.hero h1 span {
+    color: #347ff0;
+}
+
+.hero-text {
+    color: #aeb8c9;
+    max-width: 650px;
+    margin: 0 auto 55px;
+    font-size: 17px;
+}
+
+/* SEARCH BOX */
+
+.search-box {
+    background: white;
+    max-width: 650px;
+    margin: auto;
+    padding: 10px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 20px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    color: #222;
+    background: white;
+}
+
+.search-box button {
+    background: #347ff0;
+    color: white;
+    padding: 18px;
+    border-radius: 8px;
+}
+
+.search-box button:hover,
+.login-btn:hover {
+    background: #2466c9;
+}
+
+.tagline {
+    margin-top: 35px;
+    color: #7e8799;
+    letter-spacing: 5px;
+    font-size: 12px;
+}
+
+/* DISCIPLINES */
+
+.disciplines,
+.resources {
+    padding: 70px 5%;
+    text-align: center;
+}
+
+.disciplines h2,
+.resources h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.section-text {
+    color: #aeb8c9;
+ /* SEARCH RESULTS PAGE */
+
+.results-section {
+    padding: 80px 7%;
+    min-height: 80vh;
+}
+
+.results-section h1 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.results-search {
+    display: flex;
+    gap: 10px;
+    max-width: 650px;
+    margin: 30px 0 55px;
+}
+
+.results-search input {
+    flex: 1;
+    min-width: 0;
+    padding: 16px;
+    border-radius: /* EDUNEX PROFESSIONAL LIBRARY */
+
+.edunex-header {
+    padding: 25px;
+    background: #080d18;
+    color: white;
+}
+
+.edunex-header h1 {
+    color: #438cff;
+    letter-spacing: 3px;
+}
+
+.library-page {
+    padding: 25px;
+    color: white;
+}
+
+.library-intro {
+    padding: 30px 20px;
+    background: #111d32;
+    border-radius: 14px;
+    margin-bottom: 35px;
+}
+
+.library-intro span {
+    color: #438cff;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.library-intro h2 {
+    font-size: 29px;
+    margin: 15px 0;
+}
+
+.library-intro p {
+    color: #bdc8d8;
+    line-height: 1.7;
+}
+
+.category-heading {
+    margin-bottom: 20px;
+}
+
+.category-heading h2 {
+    font-size: 22px;
+}
+
+.category-heading p {
+    color: #aab5c5;
+    font-size: 14px;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.category-card {
+    background: #ffffff;
+    color: #17243a;
+    padding: 18px;
+    border-radius: 12px;
+    min-height: 180px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.category-card:active {
+    transform: scale(0.97);
+}
+
+.category-number {
+    color: #438cff;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.category-card h3 {
+    margin-top: 15px;
+    font-size: 17px;
+}
+
+.category-card p {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #667085;
+}
+
+.resource-count {
+    display: inline-block;
+    margin-top: 10px;
+    color: #1769d2;
+    font-size: 12px;
+    font-weight: bold;
+}8px;
+    border: 1px solid #dce2ed;
+    font-size: 15px;
+}
+
+.results-search button {
+    background: #347ff0;
+    color: white;
+    padding: 15px 22px;
+    b/* EDUNEX HOMEPAGE */
+
+.hero-section {
+    padding: 55px 25px;
+    background: #111d32;
+    color: white;
+}
+
+.hero-label,
+.section-heading span {
+    color: #438cff;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.hero-section h2 {
+    font-size: 34px;
+    line-height: 1.3;
+    margin: 20px 0;
+}
+
+.hero-section p {
+    color: #bdc8d8;
+    line-height: 1.7;
+}
+
+.primary-button {
+    display: inline-block;
+    background: #1769d2;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+.home-search,
+.home-disciplines,
+.featured-section {
+    padding: 30px 22px;
+    color: white;
+}
+
+.search-container {
+    display: flex;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.search-container input {
+    min-width: 0;
+    flex: 1;
+    padding: 13px;
+    border: none;
+    border-radius: 6px;
+}
+
+.search-container button,
+.featured-card button {
+    background: #1769d2;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+.section-heading {
+    margin-bottom: 22px;
+}
+
+.section-heading h2 {
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: #aab5c5;
+    line-height: 1.6;
+}
+
+.library-link {
+    margin-top: 25px;
+}
+
+.library-link a {
+    color: #438cff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.featured-card {
+    background: white;
+    color: #17243a;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.featured-card p {
+    color: #667085;
+    line-height: 1.6;
+}
+
+.edunex-footer {
+    background: #080d18;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.edunex-footer h2 {
+    color: #438cff;
+    letter-spacing: 3px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 20px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.copyright {
+    color: #8290a5;
+    font-size: 12px;
+    margin-top: 25px;
+}order-radius: 8px;
+}
+
+.results-heading {
+    margin-bottom: 25px;
+}
+
+.results-heading h2 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.results-heading p {
+    color: #aeb8c9;
+}
+
+@media (max-width: 600px) {
+    .results-section {
+        padding: 55px 20px;
+    }
+
+    .results-search {
+        flex-direction: column;
+    }
+
+    .results-search button {
+        width: 100%;
+    }
+}   margin-bottom: 40px;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.category-card {
+    background: #111a2b;
+    padding: 30px 20px;
+    border: 1px solid #202d43;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    border-color: #347ff0;
+}
+
+.category-card h3 {
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.category-card p {
+    color: #aeb8c9;
+    font-size: 14px;
+}
+
+/* RESOURCES */
+
+.resource-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.resource-card {
+    background: #111a2b;
+    border: 1px solid #202d43;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.resource-card:hover {
+    border-color: #347ff0;
+    transform: translateY(-5px);
+}
+
+.resource-card span {
+    color: #347ff0;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.resource-card h3 {
+    margin: 15px 0;
+    font-size: 20px;
+}
+
+.resource-card p {
+    color: #aeb8c9;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.resource-card button {
+    background: #347ff0;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 7px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 55px 20px;
+    background: #050912;
+    border-top: 1px solid #202d43;
+}
+
+.footer-logo {
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #aeb8c9;
+}
+
+.copyright {
+    margin-top: 25px;
+    font-size: 12px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 20px 5%;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .hero {
+        padding: 90px 5% 70px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-text {
+        font-size: 15px;
+    }
+
+    .small-heading {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .resource-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .disciplines h2,
+    .resources h2 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+}.result-card {
+    background: #ffffff;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+    border: 1px solid #dddddd;
+}
+
+.result-card h3 {
+    color: #123b75;
+}
+
+.result-card button {
+    background: #1769d2;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}.library-page {
+    padding: 25px;
+    color: white;
+}
+
+.library-page h2 {
+    color: #4b91ff;
+    font-size: 28px;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.category-card {
+    background: white;
+    color: #222;
+    padding: 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.category-card h3 {
+    color: #17477e;
+}
+
+.category-card p {
+    font-size: 14px;
+}
+
+.category-card:active {
+    transform: scale(0.97);
+}/* EDUNEX NAVIGATION */
+
+.main-navigation {
+    display: flex;
+    gap: 25px;
+    padding: 15px 25px;
+    background: #101a2b;
+}
+
+.main-navigation a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.main-navigation a.active {
+    color: #438cff;
+}
+
+.main-navigation a:hover {
+    color: white;
+}/* =====================================
+   EDUNEX PREMIUM HOMEPAGE DESIGN
+===================================== */
+
+body {
+    margin: 0;
+    background: #080f1e;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+
+.edunex-header {
+    background: #080f1e;
+    padding: 22px 25px;
+    border-bottom: 1px solid #1d2d47;
+}
+
+.edunex-header h1 {
+    font-size: 27px;
+    letter-spacing: 4px;
+    margin: 0;
+    color: #4c91ff;
+}
+
+.edunex-header p {
+    color: #aabbd3;
+    font-size: 12px;
+    margin-top: 7px;
+}
+
+/* NAVIGATION */
+
+.main-navigation {
+    background: #0d192b;
+    padding: 17px 25px;
+    border-bottom: 1px solid #1d2d47;
+}
+
+.main-navigation a {
+    color: #aabbd3;
+    text-decoration: none;
+    margin-right: 28px;
+    font-size: 14px;
+}
+
+.main-navigation a.active {
+    color: #4c91ff;
+}
+
+/* HERO SECTION */
+
+.hero-section {
+    margin: 20px;
+    padding: 45px 25px;
+    border-radius: 18px;
+    background:
+        radial-gradient(circle at top right, #174d91 0%, transparent 45%),
+        linear-gradient(135deg, #142c4d, #0c1729 75%);
+    border: 1px solid #25446b;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+}
+
+.hero-label {
+    color: #65a6ff;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero-section h2 {
+    font-size: 36px;
+    line-height: 1.25;
+    margin: 22px 0 15px;
+}
+
+.hero-section p {
+    color: #c0cde0;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.primary-button {
+    display: inline-block;
+    background: linear-gradient(135deg, #3989ff, #1760c9);
+    color: white;
+    padding: 14px 23px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+    box-shadow: 0 5px 18px rgba(23, 105, 210, 0.25);
+}
+
+/* SEARCH SECTION */
+
+.home-search {
+    margin: 35px 20px;
+    padding: 25px 20px;
+    background: #101d31;
+    border: 1px solid #223652;
+    border-radius: 15px;
+}
+
+.home-search h2 {
+    font-size: 23px;
+}
+
+.home-search p {
+    color: #9eafc7;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.search-container {
+    display: flex;
+    gap: 9px;
+    margin-top: 22px;
+}
+
+.search-container input {
+    width: 100%;
+    min-width: 0;
+    flex: 1;
+    background: #081426;
+    color: white;
+    border: 1px solid #304766;
+    padding: 15px 12px;
+    border-radius: 8px;
+    outline: none;
+    font-size: 13px;
+}
+
+.search-container input:focus {
+    border-color: #438cff;
+}
+
+.search-container button {
+    background: #2678e8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0 17px;
+    font-weight: bold;
+}
+
+/* SECTION HEADINGS */
+
+.home-disciplines,
+.featured-section {
+    padding: 30px 20px;
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+.section-heading span {
+    color: #438cff;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    font-size: 25px;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: #9eafc7;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* CATEGORY CARDS */
+
+.category-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 13px;
+}
+
+.category-card {
+    position: relative;
+    min-height: 165px;
+    background: linear-gradient(145deg, #172b46, #101c2e);
+    color: white;
+    padding: 17px;
+    border: 1px solid #294361;
+    border-radius: 13px;
+    cursor: pointer;
+    transition: 0.25s ease;
+    box-sizing: border-box;
+}
+
+.category-card:active {
+    transform: scale(0.96);
+    border-color: #438cff;
+}
+
+.category-number {
+    display: inline-block;
+    color: #65a6ff;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.category-card h3 {
+    color: #ffffff;
+    font-size: 16px;
+    margin-top: 18px;
+}
+
+.category-card p {
+    color: #a9bad0;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* LIBRARY LINK */
+
+.library-link {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.library-link a {
+    display: inline-block;
+    padding: 13px 20px;
+    color: #65a6ff;
+    border: 1px solid #31598a;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* FEATURED RESOURCES */
+
+.featured-section {
+    background: #0d192b;
+    margin-top: 25px;
+}
+
+.featured-card {
+    background: linear-gradient(145deg, #ffffff, #eaf1fb);
+    color: #17243a;
+    padding: 21px;
+    margin-bottom: 15px;
+    border-radius: 13px;
+    border: 1px solid #dce6f4;
+}
+
+.featured-card h3 {
+    font-size: 17px;
+}
+
+.featured-card p {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.featured-card button {
+    background: #1769d2;
+    color: white;
+    border: none;
+    padding: 12px 17px;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+/* FOOTER */
+
+.edunex-footer {
+    background: #060c17;
+    border-top: 1px solid #1d2d47;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.edunex-footer h2 {
+    color: #438cff;
+    letter-spacing: 4px;
+}
+
+.edunex-footer p {
+    color: #91a2ba;
+    font-size: 12px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: #d5e2f4;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+/* MOBILE IMPROVEMENTS */
+
+@media (max-width: 350px) {
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-section h2 {
+        font-size: 30px;
+    }
+}.account-button {
+    background: #2678e8;
+    color: white !important;
+    padding: 11px 16px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.main-navigation {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.main-navigation a {
+    margin-right: 0;
+}/* EDUNEX SEARCH PAGE REDESIGN */
+
+.results-hero {
+    text-align: center;
+    padding: 75px 20px 45px;
+    background: #f4f7fc;
+}
+
+.results-hero .section-label {
+    display: inline-block;
+    color: #2678e8;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.results-hero h2 {
+    font-size: clamp(30px, 5vw, 46px);
+    color: #101d35;
+    margin: 0 0 18px;
+}
+
+.results-hero p {
+    max-width: 500px;
+    margin: 0 auto;
+    color: #667085;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.search-section {
+    background: #f4f7fc;
+    padding: 10px 20px 65px;
+}
+
+.search-box {
+    max-width: 720px;
+    margin: 0 auto;
+    background: white;
+    padding: 10px;
+    border-radius: 12px;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    box-shadow: 0 10px 35px rgba(16, 29, 53, 0.09);
+    border: 1px solid #e5eaf2;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    padding: 15px;
+    font-size: 15px;
+    background: transparent;
+}
+
+.search-box button {
+    border: none;
+    background: #1769d2;
+    color: white;
+    padding: 15px 23px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.search-box button:hover {
+    background: #0e4fa8;
+}
+
+.results-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 55px 20px;
+}
+
+.results-heading {
+    margin-bottom: 30px;
+}
+
+.results-heading h2 {
+    color: #101d35;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.results-heading p {
+    color: #667085;
+    line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+    .results-hero {
+        padding: 55px 20px 35px;
+    }
+
+    .search-box {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-box button {
+        width: 100%;
+    }
+
+    .results-content {
+        padding-top: 40px;
+    }
+}
