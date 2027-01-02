@@ -185,7 +185,7 @@
                 Sign in to continue your learning journey.
             </p>
 
-            <form class="auth-form" onsubmit="showMessage(event)">
+            <form class="auth-form" onsubmit="loginUser(event)">
 
                 <label for="email">Email Address</label>
 
@@ -234,7 +234,7 @@
                     Sign In
                 </button>
 
-            </form>
+            </>
 
             <p class="auth-switch">
                 Don't have an account?
@@ -282,7 +282,39 @@
             );
         }
 
-        function forgotPassword(event) {
+        async function loginUser(event) {
+    event.preventDefault();
+
+    const email = document.getElementById("email").value.trim();
+    const password = document.getElementById("password").value;
+
+    const button = document.querySelector(".auth-button");
+
+    button.disabled = true;
+    button.textContent = "Signing In...";
+
+    try {
+        const { data, error } = await edunexSupabase.auth.signInWithPassword({
+            email: email,
+            password: password
+        });
+
+        if (error) {
+            throw error;
+        }
+
+        alert("Login successful! Welcome to EDUNEX.");
+
+        window.location.href = "dashboard.html";
+
+    } catch (error) {
+        alert("Login failed: " + error.message);
+
+    } finally {
+        button.disabled = false;
+        button.textContent = "Sign In";
+    }
+        }
             event.preventDefault();
 
             alert(
