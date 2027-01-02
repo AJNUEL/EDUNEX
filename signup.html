@@ -145,9 +145,7 @@
             <p class="auth-description">
                 Join a growing ecosystem of learners,
                 educators and knowledge seekers.
-            </p>
-
-            <form class="auth-form" onsubmit="showMessage(event)">
+            <form class="auth-form" onsubmit="registerUser(event)">
 
                 <label for="fullName">Full Name</label>
                 <input
@@ -194,7 +192,7 @@
                     Create Account
                 </button>
 
-            </form>
+            </>
 
             <p class="auth-switch">
                 Already have an account?
@@ -226,6 +224,45 @@
             );
         }
     </script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script>
+async function registerUser(event) {
+    event.preventDefault();
 
+    const fullName = document.getElementById("fullName").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const institution = document.getElementById("institution").value.trim();
+    const role = document.getElementById("role").value;
+    const password = document.getElementById("password").value;
+
+    const button = document.querySelector(".auth-button");
+
+    button.disabled = true;
+    button.textContent = "Creating Account...";
+
+    const { data, error } = await edunexSupabase.auth.signUp({
+        email: email,
+        password: password,
+        options: {
+            data: {
+                full_name: fullName,
+                institution: institution,
+                role: role
+            }
+        }
+    });
+
+    button.disabled = false;
+    button.textContent = "Create Account";
+
+    if (error) {
+        alert(error.message);
+        return;
+    }
+
+    alert("Registration successful! Please check your email to confirm your account.");
+}
+</script>
 </body>
 </html>
